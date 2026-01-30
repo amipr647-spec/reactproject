@@ -1,0 +1,23 @@
+
+.font {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+ 
+}
+
+.centered {
+  
+     
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  padding-top: 20px;
+  transform: translate(-50%, -50%);
+}
+
+.zoom:hover {
+        transform:scale(1.1);
+        transition:transform 0.1s ;
+}

@@ -1,0 +1,13 @@
+
+.font {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+ 
+}
+
+.about-container {
+    margin-top: 80px;  /* Space above About Us */
+    margin-bottom: 50px; /* Optional space below About Us */
+}

@@ -1,0 +1,43 @@
+
+.font {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+ 
+}
+
+.banner {
+  margin-bottom: 100px; /* 👈 ivide space varum */
+}
+
+.menu-items {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.menu-banner {
+  margin-bottom: 60px;
+}
+
+.centered {
+  
+     
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  padding-top: 20px;
+  transform: translate(-50%, -50%);
+}
+
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.container-fluid {
+  padding: 0;         /* bootstrap space remove */
+}
